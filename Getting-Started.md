@@ -1,9 +1,22 @@
+# Table of Contents
+- [Requirements](#requirements)
+  * [Arm support](#arm-support)
+- [About the simulator](#about-the-simulator)
+  * [Assumptions](#assumptions)
+  * [Configuration](#configuration)
+- [Setup](#setup)
+  * [Grab the hlpr_simulation packages](#grab-the-hlpr-simulation-packages)
+- [Startup](#startup)
+
 # Requirements
 
 - Ubuntu 14.04 Trusty (this is the only distro we've tested on so far)
 - ROS [Indigo](http://wiki.ros.org/indigo)
 - Stanley Vector [Repo](https://github.com/StanleyInnovation/vector_v1)
 - Gazebo 2 (included in ROS Indigo)
+
+## Arm support
+If you want to have support to control the arm - you will need the HLP-R manipulation stack. Setup and instructions can be found in the [hlpr_manipulation](https://github.com/HLP-R/hlpr_manipulation) repo.
 
 # About the simulator
 Currently we are using Gazebo 2 - the default Gazebo version that comes with Indigo. There are some plans to upgrade this to Gazebo 7, but currently it is not supported.
