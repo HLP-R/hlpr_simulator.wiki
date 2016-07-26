@@ -49,3 +49,10 @@ This assumes you are continuing from the installation from the Stanley wiki.
 # Startup 
 Simply launch the whole pipeline (make sure your flags are set correctly in `vector_controller.launch`)
   - `roslaunch hlpr_gazebo vector.launch`
+
+You should see the robot in a small room with a desk. There should be a small box on the desk. If the box is not there, you might have to respawn the box
+
+- Delete the bean_box from the scene using the gazebo interface
+- `roslaunch hlpr_gazebo spawn_box.launch`
+
+The robot should be in a starting pose for the arm with the linear actuator at 0.5 meters. Note: to change the default values, you can look at the `vector_controller.launch` file in `hlpr_gazebo/launch`
