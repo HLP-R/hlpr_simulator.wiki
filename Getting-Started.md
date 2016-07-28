@@ -43,7 +43,7 @@ This assumes you are continuing from the installation from the Stanley wiki.
 1. Clone the hlpr_simulation package
   - We suggest putting it in a `~/Software/HLP-R/` folder
 2. Add hlpr_simulation package to your catkin workspace
-  - `ln -s ~/Software/HLP-R/hlpr_simulation/ ~/vector_ws/src/`
+  - `ln -s ~/Software/HLP-R/hlpr_simulator/ ~/vector_ws/src/`
 3. Run `catkin_make` on your workspace
 
 # Startup 
