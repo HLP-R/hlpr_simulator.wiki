@@ -5,7 +5,8 @@
   * [Assumptions](#assumptions)
   * [Configuration](#configuration)
 - [Setup](#setup)
-  * [Grab the hlpr_simulation packages](#grab-the-hlpr-simulation-packages)
+  * [Grab the hector_gazebo packages](#grab-the-forked-hector_gazebo-packages)
+  * [Grab the hlpr_simulation packages](#grab-the-hlpr_simulation-packages)
 - [Startup](#startup)
 
 # Requirements
