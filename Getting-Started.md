@@ -5,7 +5,6 @@
   * [Assumptions](#assumptions)
   * [Configuration](#configuration)
 - [Setup](#setup)
-  * [Grab the hector_gazebo packages](#grab-the-forked-hector_gazebo-packages)
   * [Grab the hlpr_simulation packages](#grab-the-hlpr_simulation-packages)
 - [Startup](#startup)
 
@@ -21,7 +20,6 @@ If you want to have support to control the arm - you will need the HLP-R manipul
 
 # About the simulator
 Currently we are using Gazebo 2 - the default Gazebo version that comes with Indigo. There are some plans to upgrade this to Gazebo 7, but currently it is not supported.
-Additionally, we use a Gazebo plug-in to simulate robot motion that does not support holonomic robots. Until this is resolved, we use a fork of this plug-in with patches applied.
 
 ## Assumptions
 The simulator currently makes some assumptions about the platform.
@@ -40,12 +38,6 @@ By default teleop with the arm is disabled unless these flags are set. The flags
 
 # Setup
 This assumes you are continuing from the installation from the Stanley wiki.
-
-
-## Grab the forked hector_gazebo packages
-1. Clone the hector_gazebo fork in the HLP-R repository
-2. Add hector_gazebo package to your catkin workspace
-  - `ln -s ~/Software/HLP-R/hector_gazebo/ ~/vector_ws/src/`
 
 ## Grab the hlpr_simulation packages
 1. Clone the hlpr_simulation package
